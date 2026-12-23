@@ -1,0 +1,7 @@
+Shelf Japan サイトの写真の出どころ（12/23）
+ぜんぶ Pexels（Pexels License＝無料・商用OK・クレジット不要）。3枚とも撮影：Mikhail Nilov。AI生成の表示なし。
+hero.webp / hero-cut.webp … https://www.pexels.com/photo/stainless-steel-flask-on-a-surface-with-ice-cubes-7815021/（hero-cut は水筒だけ切り抜き）
+yellow.webp … https://www.pexels.com/photo/a-metallic-flask-7814989/
+ice.webp … https://www.pexels.com/photo/stainless-steel-flask-on-a-surface-with-ice-cubes-7815024/
+
+検索候補のデータ（サイトの「直訳だと売れない」見本）：Amazon.co.jp の検索候補 completion.amazon.co.jp を 2026-12-23 に取得。
